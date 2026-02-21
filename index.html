@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta name="description" content="">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js"></script>
+    <style>
+        * {
+            margin: 0  auto;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: black;
+            color: white;
+        }
+        .block1 {
+            margin-top: 1px;
+            width: 100px;
+            height: 100px;
+            padding: 27px;
+            text-align: center;
+            font-family: sans-serif;
+            color: white;
+            border: 1px solid white;
+            border-radius: 20px;
+
+        }
+
+        .block2, .block3, .block4 {
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="block1" id="block1">
+            <h1>X</h1>
+        </div>
+
+        <br>
+
+        <div class="block2">
+            <h4>27/12/25 at 7.40PM</h4>
+        </div>
+
+        <br>
+
+        <div class="block3">
+            <h4>Welcome to X</h4>
+            <br>
+            <p>I Will Be Back Soon</p>
+            <br>
+            <p>I love you</p>
+        </div>
+
+        <br>
+
+        <div class="block4">
+            <h4>21/2/25 at 8:26AM</h4>
+        </div>
+    </div>
+
+    <script>
+        let block1 = document.getElementById('block1');
+        block1.addEventListener('click', function() {
+            alert("Welcome to X");
+        });
+    </script>
+    
+</body>
+</html>
